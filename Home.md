@@ -87,71 +87,24 @@ GET /api/healthcare/appointments - List appointments
 GET /api/healthcare/records - Access medical records
 POST /api/healthcare/consultation - Request consultation
 
-Frontend Component Plan
-BreastCancerDetection/frontend
-src/
-├── components/
-│   ├── Auth/
-│   │   ├── Login.js
-│   │   └── Register.js
-│   ├── Detection/
-│   │   ├── UploadImage.js
-│   │   ├── ProcessingStatus.js
-│   │   └── DetectionResult.js
-│   ├── History/
-│   │   ├── HistoryList.js
-│   │   └── HistoryDetail.js
-│   └── common/
-│       ├── Header.js
-│       ├── Footer.js
-│       └── LoadingSpinner.js
-├── services/
-│   ├── api.js
-│   ├── auth.js
-│   └── detection.js
-├── styles/
-│   └── main.css
-├── App.js
-└── index.js
+1. BreastCancerDetection Frontend
+Path: BreastCancerDetection/frontend/src/
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Folder | Purpose | Files
+-- | -- | --
+components/Auth | User authentication UI | Login.js, Register.js
+components/Detection | Image upload & detection flow | UploadImage.js, ProcessingStatus.js, DetectionResult.js
+components/History | Detection history pages | HistoryList.js, HistoryDetail.js
+components/common | Shared UI elements | Header.js, Footer.js, LoadingSpinner.js
+services | API & business logic | api.js, auth.js, detection.js
+styles | CSS styling | main.css
+Root Files | Main entry points | App.js, index.js
 
-Frontend/
-src/
-├── components/
-│   ├── Dashboard/
-│   │   ├── Overview.js
-│   │   └── Stats.js
-│   ├── Navigation/
-│   │   ├── MainNav.js
-│   │   └── SideMenu.js
-│   └── common/
-│       ├── Header.js
-│       └── Footer.js
-├── services/
-│   └── api.js
-├── styles/
-│   └── main.css
-├── App.js
-└── index.js
-
-Healthcare/frontend
-src/
-├── components/
-│   ├── Appointments/
-│   │   ├── AppointmentForm.js
-│   │   └── AppointmentList.js
-│   ├── Records/
-│   │   ├── MedicalRecords.js
-│   │   └── RecordDetail.js
-│   └── common/
-│       ├── Header.js
-│       └── Footer.js
-├── services/
-│   ├── api.js
-│   └── appointments.js
-├── styles/
-│   └── main.css
-├── App.js
-└── index.js
+</body></html><!--EndFragment-->
+</body>
+</html>
 
 installation Guide
 Prerequisites
