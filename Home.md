@@ -1,11 +1,11 @@
 # Welcome to the iwb25-217-yunera wiki!
 
-**## BreastGuard Documentation**
+ BreastGuard Documentation**
 
-## Project Overview
+ Project Overview
 _BreastGuard is an AI-powered breast cancer detection system designed to make early detection accessible and accurate. The project combines modern web technologies with machine learning to provide a comprehensive healthcare solution._
 
-**## Key Features:**
+ Key Features:
 
 * Early breast cancer detection through AI image analysis
 * Secure user authentication and data privacy
@@ -13,7 +13,7 @@ _BreastGuard is an AI-powered breast cancer detection system designed to make ea
 * Medical report generation
 * User-friendly interfaces for patients and healthcare professionals
 
-**## Technology Stack:**
+Technology Stack:
 
 * Frontend: React.js
 * Backend: Node.js with Express
@@ -22,7 +22,7 @@ _BreastGuard is an AI-powered breast cancer detection system designed to make ea
 * Authentication: JWT
 * Cloud Services: Various ML and healthcare APIs
 
-**## System Architecture**
+System Architecture
 The BreastGuard system follows a three-tier architecture with an additional integration layer powered by Ballerina:
 
 ┌─────────────────┐     ┌───────────────────┐     ┌─────────────────┐     ┌─────────────────┐
