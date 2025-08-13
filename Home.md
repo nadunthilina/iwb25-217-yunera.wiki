@@ -24,20 +24,18 @@ Cloud Services: Various ML and healthcare APIs
 
 System Architecture
 The BreastGuard system follows a three-tier architecture with an additional integration layer powered by Ballerina:
+
 ┌─────────────────┐     ┌───────────────────┐     ┌─────────────────┐     ┌─────────────────┐
-│                 │     │                   │     │                 │     │                 │
-│   React.js      │────▶│  Node.js/Express  │────▶│    Ballerina    │────▶│  External APIs  │
-│   Frontends     │◀────│  API Backend      │◀────│  Integration    │◀────│  & ML Services  │
-│                 │     │                   │     │                 │     │                 │
+│ React.js Frontend│────▶│ Node.js/Express  │────▶│    Ballerina    │────▶│ External APIs &  │
+│  (UI Layer)      │◀────│ REST API Backend │◀────│ Integration     │◀────│ ML Services     │
 └─────────────────┘     └───────────────────┘     └─────────────────┘     └─────────────────┘
                                    │
                                    ▼
                           ┌─────────────────┐
-                          │                 │
                           │    MongoDB      │
-                          │    Database     │
-                          │                 │
+                          │   Database      │
                           └─────────────────┘
+
 
 Frontend Layer:
 
